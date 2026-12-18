@@ -124,6 +124,16 @@
 
 ---
 
+### Technical Micro-Guides (PT-BR)
+
+Short, mechanism-first study guides in Brazilian Portuguese, with compiled and tested code and commented exercises:
+
+- [Pointers in C: addresses, memory and the errors that break programs](https://kiwify.app/xSaTUiA)
+- [equals and hashCode in Java: the contract your collections require](https://kiwify.app/9MXGv8J)
+- [Bundle with both guides](https://kiwify.app/alpmgrc)
+
+---
+
 <div align="center">
   <a name="contact"></a>
   
