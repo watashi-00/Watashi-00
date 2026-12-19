@@ -126,11 +126,9 @@
 
 ### Technical Micro-Guides (PT-BR)
 
-Short, mechanism-first study guides in Brazilian Portuguese, with compiled and tested code and commented exercises:
+Short, mechanism-first study guides in Brazilian Portuguese, with compiled and tested code and commented exercises. All guides, free samples and study roadmaps live in one place:
 
-- [Pointers in C: addresses, memory and the errors that break programs](https://kiwify.app/xSaTUiA) · [Free sample (PDF)](samples/amostra-c-ponteiros.pdf)
-- [equals and hashCode in Java: the contract your collections require](https://kiwify.app/9MXGv8J) · [Free sample (PDF)](samples/amostra-java-equals-hashcode.pdf)
-- [Bundle with both guides](https://kiwify.app/alpmgrc)
+**[engineering-roadmaps-and-samples](https://github.com/watashi-00/engineering-roadmaps-and-samples)**
 
 ---
 
